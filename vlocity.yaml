@@ -1,0 +1,12 @@
+projectPath: ./vlocity
+
+manifest:
+  - OmniScript
+  - IntegrationProcedure
+  - DataRaptor
+  - VlocityUITemplate
+  - VlocityCard
+
+autoRetryErrors: true
+supportForceDeploy: true
+runJavaScript: true
